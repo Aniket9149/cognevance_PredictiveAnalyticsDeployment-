@@ -1,0 +1,5 @@
+model,accuracy,precision,recall,f1_score,roc_auc,cv_roc_auc_mean,cv_roc_auc_std
+Logistic Regression,0.7331,0.4983,0.7941,0.6124,0.8419,0.8457,0.0112
+Deep Learning MLP,0.7991,0.6463,0.5374,0.5869,0.8418,0.84,0.0088
+Random Forest,0.7658,0.5428,0.746,0.6284,0.8415,0.846,0.0092
+Gradient Boosting,0.7984,0.651,0.5187,0.5774,0.8397,0.8448,0.0072
